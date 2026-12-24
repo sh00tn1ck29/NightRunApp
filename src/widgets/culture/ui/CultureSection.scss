@@ -89,7 +89,7 @@
 
   &__card-body {
     display: grid;
-    grid-template-columns: 36px minmax(0, 1fr) 44px;
+    grid-template-columns: 36px minmax(0, 1fr);
     align-items: start;
     gap: 20px;
     padding-top: 22px;
@@ -114,18 +114,6 @@
     font: 400 16px/1.5 var(--font-primary);
   }
 
-  &__arrow {
-    display: grid;
-    place-items: center;
-    width: 44px;
-    height: 44px;
-    margin-top: 20px;
-    border: 1px solid #515350;
-    border-radius: 50%;
-    color: #c9c7bf;
-  }
-
-  &__arrow svg { width: 19px; height: 19px; stroke: currentColor; stroke-width: 1.5; }
   &__card:hover &__card-title { color: #ff513b; }
 
   @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
@@ -138,8 +126,7 @@
     &__heading { min-height: 200px; margin-block: 48px; }
     &__grid { column-gap: 24px; row-gap: 64px; padding-bottom: 90px; }
     &__card:nth-child(even) { top: 90px; }
-    &__card-body { grid-template-columns: 24px minmax(0, 1fr) 36px; gap: 12px; }
-    &__arrow { width: 36px; height: 36px; }
+    &__card-body { grid-template-columns: 24px minmax(0, 1fr); gap: 12px; }
   }
 
   @media (max-width: 767px) {

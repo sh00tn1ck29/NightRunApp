@@ -77,9 +77,6 @@ export function CultureSection() {
                   <h3 className="culture__card-title" id={`culture-${story.id}`}>{story.title}</h3>
                   <p className="culture__description">{story.description}</p>
                 </div>
-                <span className="culture__arrow" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-6 6 6-6 6" /></svg>
-                </span>
               </div>
             </article>
           ))}

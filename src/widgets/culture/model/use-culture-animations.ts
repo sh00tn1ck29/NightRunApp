@@ -32,7 +32,7 @@ export function useCultureAnimations(sectionRef: RefObject<HTMLElement | null>) 
 
       section.querySelectorAll<HTMLElement>('.culture__card').forEach((card) => {
         const elements = card.querySelectorAll<HTMLElement>(
-          '.culture__image-wrap, .culture__card-number, .culture__copy, .culture__arrow',
+          '.culture__image-wrap, .culture__card-number, .culture__copy',
         );
 
         gsap.from(elements, {
