@@ -2,9 +2,9 @@ import { ResponsiveImage } from '../../../shared/ui/ResponsiveImage';
 import { useRef } from 'react';
 import { useCultureAnimations } from '../model/use-culture-animations';
 import driftPhoto from '../assets/drift.jpg';
-import tuningPhoto from '../assets/tuning.jpg';
-import enginePhoto from '../assets/engine.jpg';
-import goldenPhoto from '../assets/golden.jpg';
+import tuningPhoto from '../../../shared/assets/jdm/a80-jdm-rolling.jpg';
+import enginePhoto from '../../../shared/assets/jdm/rx7-editorial-blue.jpg';
+import goldenPhoto from '../../../shared/assets/jdm/nsx-meet.jpg';
 import './CultureSection.scss';
 
 const stories = [
@@ -24,7 +24,7 @@ const stories = [
     description: 'Every machine tells the story of its driver—one part, one late night at a time.',
     japanese: 'チューニング',
     image: tuningPhoto,
-    alt: 'A modified Mustang on a narrow forest road',
+    alt: 'Modified white Toyota Supra A80 driving along a tree-lined road',
   },
   {
     id: 'engine',
@@ -33,7 +33,7 @@ const stories = [
     description: 'High-revving fours, sequential turbos and the unmistakable pulse of a rotary.',
     japanese: 'エンジン',
     image: enginePhoto,
-    alt: 'Two friends beside a white car on a mountain road after dark',
+    alt: 'Blue modified Mazda RX-7 FD under exhibition lighting',
   },
   {
     id: 'golden',
@@ -42,7 +42,7 @@ const stories = [
     description: 'A golden decade when engineering ambition escaped onto the mountain roads.',
     japanese: '黄金時代',
     image: goldenPhoto,
-    alt: 'A sports car on a winding mountain road in golden sunset light',
+    alt: 'Red first-generation Honda NSX at an outdoor car meet',
   },
 ];
 

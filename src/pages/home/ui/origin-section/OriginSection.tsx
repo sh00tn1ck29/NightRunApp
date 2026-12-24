@@ -1,6 +1,6 @@
 import { ResponsiveImage } from '../../../../shared/ui/ResponsiveImage';
 import landscape from '../../assets/origin-landscape.jpg';
-import nightDrive from '../../assets/origin-night.jpg';
+import nightDrive from '../../../../shared/assets/jdm/rx7-editorial-white.jpg';
 import './OriginSection.scss';
 
 export function OriginSection() {
@@ -55,7 +55,7 @@ export function OriginSection() {
             <div className="origin__photo-tilt" data-origin-tilt>
               <ResponsiveImage
                 src={nightDrive}
-                alt="Red car taillights glowing on a dark road"
+                alt="White Mazda RX-7 FD with a rear wing and Japanese licence plate"
                 width="480"
                 height="640"
                 loading="eager"

@@ -1,6 +1,6 @@
 import { ResponsiveImage } from '../../../../shared/ui/ResponsiveImage';
 import tougePhoto from '../../assets/scene-touge.jpg';
-import expresswayPhoto from '../../assets/scene-expressway.jpg';
+import expresswayPhoto from '../../../../shared/assets/jdm/a80-jdm-night.jpg';
 import tuningPhoto from '../../assets/scene-tuning.jpg';
 import { machines, machinePhotoCredits } from '../../../../entities/machine';
 
@@ -10,7 +10,7 @@ import './ScenesSection.scss';
 
 const scenes = [
   { id: 'touge', number: '01', title: 'Touge', eyebrow: 'Mountain discipline', japanese: '峠', image: tougePhoto, alt: 'J’s Racing S2000 followed by a Mazda RX-7 during a real Hot-Version touge battle at Gunsai', description: 'Narrow passes rewarded rhythm rather than raw power. Drivers learned braking points, weight transfer and the value of a lightweight chassis.', credit: 'Hot-Version Vol.140 / Gunsai', source: 'https://www.hot-version.jp/hotversion/140/' },
-  { id: 'expressway', number: '02', title: 'Expressway', eyebrow: 'Midnight velocity', japanese: '首都高', image: expresswayPhoto, alt: 'Black taxi beneath neon karaoke signs in Tokyo at night', description: 'Tokyo and Osaka expressways shaped a different technical language: stability, cooling, gearing and high-speed confidence under sodium lights.', credit: 'Jon Tang / Unsplash', source: 'https://unsplash.com/photos/FIvA_ImhRsM' },
+  { id: 'expressway', number: '02', title: 'Expressway', eyebrow: 'Midnight velocity', japanese: '首都高', image: expresswayPhoto, alt: 'Toyota Supra A80 surrounded by photographers at a night car meet', description: 'Tokyo and Osaka expressways shaped a different technical language: stability, cooling, gearing and high-speed confidence under sodium lights.', credit: 'Komorebi Photo / Unsplash', source: 'https://unsplash.com/photos/yZXYbCwAqSc' },
   { id: 'tuning', number: '03', title: 'Tuning', eyebrow: 'Built through iteration', japanese: '改造', image: tuningPhoto, alt: 'Modified black Nissan Skyline with purple underglow at a Tokyo street meet', description: 'Workshops became laboratories. Suspension, boost, aero and engine response were refined one late night and one test run at a time.', credit: 'Kevin Woblick / Unsplash', source: 'https://unsplash.com/photos/k055eAqGh3k' },
   { id: 'media', number: '04', title: 'Media', eyebrow: 'The culture recorded', japanese: '記録', image: mediaMachine.image, alt: mediaMachine.imageAlt, description: 'Option, Best Motoring, tuning catalogues and games documented the scene, turning local knowledge into an international visual language.', credit: mediaCredit.author, source: mediaCredit.source },
 ];
