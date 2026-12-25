@@ -1,7 +1,7 @@
 import type { RefObject } from 'react';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
-import type { MachineId } from '../../../entities/machine';
+import type { MachineId } from '@/entities/machine';
 
 gsap.registerPlugin(useGSAP);
 

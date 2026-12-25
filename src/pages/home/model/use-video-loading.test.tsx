@@ -48,3 +48,37 @@ it('dismisses the loader when metadata was cached before mounting', () => {
   const { result } = renderHook(() => useVideoLoading({ current: video }));
   expect(result.current.status).toBe('ready');
 });
+
+it('falls back on a source error and ignores late metadata', () => {
+  vi.stubGlobal('matchMedia', vi.fn().mockReturnValue({ matches: false }));
+  const video = document.createElement('video');
+  const source = document.createElement('source');
+  video.append(source);
+  const videoRef = { current: video };
+  const { result } = renderHook(() => useVideoLoading(videoRef));
+  act(() => source.dispatchEvent(new Event('error')));
+  expect(result.current.status).toBe('error');
+  act(() => video.dispatchEvent(new Event('loadedmetadata')));
+  expect(result.current.status).toBe('error');
+});
+
+it('does not request video when data saving is enabled', () => {
+  vi.stubGlobal('matchMedia', vi.fn().mockReturnValue({ matches: false }));
+  vi.stubGlobal('navigator', { connection: { saveData: true } });
+  const { result } = renderHook(() => useVideoLoading({ current: document.createElement('video') }));
+  expect(result.current.shouldLoadVideo).toBe(false);
+  expect(result.current.status).toBe('ready');
+});
+
+it('responds to a reduced motion change and cleans up its subscription', () => {
+  const motion = { matches: false, addEventListener: vi.fn(), removeEventListener: vi.fn() };
+  vi.stubGlobal('matchMedia', vi.fn().mockReturnValue(motion));
+  const videoRef = { current: document.createElement('video') };
+  const { result, unmount } = renderHook(() => useVideoLoading(videoRef));
+  expect(result.current.shouldLoadVideo).toBe(true);
+  act(() => { motion.matches = true; motion.addEventListener.mock.calls[0][1](); });
+  expect(result.current.shouldLoadVideo).toBe(false);
+  expect(result.current.status).toBe('ready');
+  unmount();
+  expect(motion.removeEventListener).toHaveBeenCalledWith('change', expect.any(Function));
+});

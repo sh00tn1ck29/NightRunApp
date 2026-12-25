@@ -4,8 +4,8 @@
   color: #141719;
 
   &__container { width: min(88%, 1680px); margin-inline: auto; }
-  &__section-label { display: flex; align-items: center; gap: 22px; margin: 0; color: #85847e; font: 400 9px/1.5 var(--font-technical); letter-spacing: 1.5px; text-transform: uppercase; }
-  &__section-number { color: #ff513b; }
+  &__section-label { display: flex; align-items: center; gap: 22px; margin: 0; color: #63645f; font: 400 9px/1.5 var(--font-technical); letter-spacing: 1.5px; text-transform: uppercase; }
+  &__section-number { color: #b93728; }
   &__section-rule { width: 60px; height: 1px; background: #c8c6bf; }
 
   &__layout { display: grid; grid-template-columns: 1.4fr 1fr; gap: 7%; margin-top: 82px; align-items: start; }

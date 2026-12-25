@@ -1,22 +1,25 @@
 import { useEffect } from 'react';
-import { useLocation, useSearchParams } from 'react-router';
-import { defaultMachineId, machines, type MachineId } from '../../../entities/machine';
+import { useLocation, useNavigate, useSearchParams } from 'react-router';
+import { defaultMachineId, machines, type MachineId } from '@/entities/machine';
 
 export function useMachineSelection() {
-  const [searchParams, setSearchParams] = useSearchParams();
+  const [searchParams] = useSearchParams();
   const location = useLocation();
+  const navigate = useNavigate();
   const requestedId = searchParams.get('car');
   const selectedMachine = machines.find((machine) => machine.id === requestedId)
     ?? machines.find((machine) => machine.id === defaultMachineId)!;
-  const invalidSelection = requestedId !== null && requestedId !== selectedMachine.id;
+  const invalidSelection = requestedId !== null
+    && (requestedId !== selectedMachine.id || searchParams.getAll('car').length > 1);
 
   useEffect(() => {
     if (!invalidSelection) return;
 
     const next = new URLSearchParams(searchParams);
-    next.set('car', defaultMachineId);
-    setSearchParams(next, { replace: true, preventScrollReset: true });
-  }, [invalidSelection, searchParams, setSearchParams]);
+    next.set('car', selectedMachine.id);
+    navigate({ pathname: location.pathname, search: `?${next.toString()}`, hash: location.hash },
+      { replace: true, preventScrollReset: true });
+  }, [invalidSelection, searchParams, selectedMachine.id, navigate, location.pathname, location.hash]);
 
   const getMachineLocation = (id: MachineId) => {
     const next = new URLSearchParams(searchParams);

@@ -1,4 +1,4 @@
-import type { MachineId } from '../../../entities/machine';
+import type { MachineId } from '@/entities/machine';
 
 type MachineDetails = {
   chassis: string;

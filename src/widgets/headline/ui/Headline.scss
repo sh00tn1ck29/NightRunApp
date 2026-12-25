@@ -153,13 +153,13 @@
     right: 8px;
     top: -16px;
     color: #858783;
-    font-size: 7px;
+    font-size: 9px;
   }
 
   &__label {
     display: block;
     color: #858783;
-    font-size: 7px;
+    font-size: 9px;
     line-height: 1.5;
     letter-spacing: 0.5px;
   }
@@ -179,7 +179,7 @@
 
   &__unit {
     color: #e9b83e;
-    font-size: 7px;
+    font-size: 9px;
   }
 
   &__speed {
@@ -245,7 +245,7 @@
     .headline__label {
       position: relative;
       z-index: 2;
-      font-size: 6px;
+      font-size: 8px;
     }
   }
 
@@ -388,6 +388,3 @@
     }
   }
 }
-
-
-

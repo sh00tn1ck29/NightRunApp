@@ -1,8 +1,8 @@
 import { useRef } from 'react';
-import { Header } from '../../../widgets/header';
+import { Header } from '@/widgets/header';
 import { useLegendsAnimations } from '../model/use-legends-animations';
-import { MachineArchive } from '../../../widgets/machine-archive';
-import { Footer } from '../../../widgets/footer';
+import { MachineArchive } from '@/widgets/machine-archive';
+import { Footer } from '@/widgets/footer';
 import './LegendsPage.scss';
 
 export function LegendsPage() {

@@ -2,85 +2,91 @@
 
 **[Live Demo — View the project](https://night-run-app.vercel.app/)**
 
-A responsive SPA built with React and TypeScript to explore Japanese performance cars and the culture behind them. The experience combines a custom Blender animation controlled by scrolling, an interactive machine archive, and editorial stories about JDM history.
+A responsive React and TypeScript SPA about Japanese performance cars and JDM culture. A Blender-rendered AE86 video follows scroll position, alongside animated telemetry, a searchable vehicle archive and editorial stories.
 
----
+## Features
 
-### Key Features
+- Scroll-controlled hero with synchronized speed, RPM, bars, needle and progress line.
+- Six vehicle detail pages built from one template: technical data, history, four-photo gallery and related legends.
+- Brand filtering and normalized instant search, including model names and Japanese labels.
+- Home showcase selection stored in the `car` URL parameter; unrelated parameters and anchors survive changes and history navigation.
+- Responsive Home, Legends and Culture pages, shared navigation and footer variants.
+- Keyboard focus management, skip link, resource error states and reduced-motion support.
+- A static hero poster when video fails, reduced motion is enabled, or the browser requests data saving. Video buffers metadata first and follows the original scroll timeline when available.
 
-- **Scroll-Controlled Hero:** A custom AE86 animation rendered in Blender, synchronized with scrolling through GSAP ScrollTrigger.
-- **Animated Telemetry:** Speed, RPM, a tachometer needle, and a progress indicator linked to the hero animation.
-- **Machine Archive:** Six JDM icons with shared vehicle data, brand filters, instant search, result counts, and a resettable empty state.
-- **Interactive Showcase:** Machine selection on the home page synchronized with URL query parameters.
-- **Culture Page:** Editorial sections covering JDM origins, key milestones, Initial D, touge, tuning, and the community’s global legacy.
-- **Motion & Interaction:** Scroll reveals, image zoom, and pointer-driven 3D tilt effects, with reduced-motion support for entrance and hover animations.
-- **Responsive UI:** Adaptive layouts, mobile video framing, shared navigation, and reusable footer variants.
+## Stack
 
----
+React 19, TypeScript (strict mode), Vite, React Router, SCSS/BEM, GSAP/ScrollTrigger, Vitest, Testing Library and Oxlint. Sharp generates responsive WebP files. No backend, account system or external vehicle API is required.
 
-### Tech Stack
+## Run locally
 
-- **Framework & Language:** [React](https://react.dev/), [TypeScript](https://www.typescriptlang.org/)
-- **Routing:** [React Router](https://reactrouter.com/)
-- **Animation:** [GSAP & ScrollTrigger](https://gsap.com/), [GSAP React](https://gsap.com/resources/React/)
-- **Styling:** [Sass (SCSS)](https://sass-lang.com/), [BEM](https://en.bem.info/methodology/)
-- **Architecture:** [Feature-Sliced Design](https://feature-sliced.design/)
-- **Build & Quality:** [Vite](https://vite.dev/), [Oxlint](https://oxc.rs/docs/guide/usage/linter.html)
-- **3D & Video Assets:** [Blender](https://www.blender.org/), [FFmpeg](https://ffmpeg.org/)
-
----
-
-### Project Structure
-
-```text
-src/
-  app/       # Application setup, routing, fonts, and global styles
-  pages/     # Home, Legends, Culture, and Not Found pages
-  widgets/   # Header, footer, showcase, archive, and other page blocks
-  entities/  # Shared machine data, types, images, and photo credits
-```
-
-- **Layer Dependencies:** Modules import from lower layers: `app → pages → widgets → entities`.
-- **Public API:** Cross-slice imports use each slice’s `index.ts`.
-- **Local Logic:** Animation and filtering hooks live in `model`; components and SCSS live in `ui`.
-- **Shared Data:** The home showcase and Legends archive use the same local machine catalog. No backend or vehicle API is required.
-
----
-
-### Breakpoint Management
-
-- **Desktop:** Full layouts, with section-specific adjustments around `1024px` and `1100px`.
-- **Tablet:** Intermediate layouts from `768px`, with adjustments based on each section.
-- **Mobile:** Below `768px`.
-- **Portrait Video:** Dedicated framing below `1024px` in portrait orientation.
-
----
-
-### Getting Started
+Use **Node.js 24.11 or newer** and npm. Node 24 is used in CI; `.nvmrc` selects it for compatible version managers.
 
 ```sh
-npm install
+npm ci
 npm run dev
 ```
 
+Open the Local URL printed by Vite, normally http://localhost:5173. For an existing installation, `npm run dev` is enough. Windows PowerShell users whose execution policy blocks `npm.ps1` can use `npm.cmd run dev`.
+
 ```sh
-npm run build    # Type-check and create the production build
-npm run preview  # Preview the production build locally
-npm run lint     # Run Oxlint
+npm run lint                 # Oxlint (warnings fail) + FSD import checks
+npm test                     # Run all tests once
+npm test -- --watch           # Watch mode
+npm run check:architecture    # Layer dependencies and slice public APIs
+npm run build                # Type-check + production build, including manifest
+npm run bundle:report        # Entry, per-route dependencies and total JS sizes
+npm run preview              # Serve the production build locally
+npm run optimize:assets      # Regenerate WebP variants and Japanese font CSS
 ```
 
-Routes: `/`, `/legends`, and `/culture`. Unknown routes display the Not Found page.
+## Architecture
 
-For deployment, configure the host to serve `index.html` for client-side routes so direct links and page refreshes work correctly.
+Feature-Sliced Design layers are used only where needed:
 
----
+```text
+src/
+  app/         # Routing, lazy page boundaries, global styles and fonts
+  pages/       # Home, Legends, Machine, Culture, Not Found
+  widgets/     # Header, footer, headline, showcase, archive, Racing
+  entities/    # Machine catalog, types and image credit metadata
+  shared/      # Generic UI, responsive-image helper, generated media
+scripts/       # Media generation, architecture check and bundle report
+.github/       # CI workflow
+```
 
-### Media Credits
+Dependencies flow downward: `app → pages → widgets → entities → shared`. Slices on the same layer do not import each other. Cross-slice imports use `index.ts`; `@/` resolves to `src/` in TypeScript, Vite and tests. Shared segments can import other shared segments.
 
-Vehicle and editorial image credits are stored alongside their assets or displayed below the images. Additional source details are listed in `src/pages/culture/assets/SOURCES.md` and `src/widgets/culture/assets/SOURCES.md`.
+A `features` layer is intentionally absent. Archive search/filtering and Home selection are local widget hooks; page-specific animations and gallery loading remain in their page's `model` directory. Vehicle data is local, so there is no server-state library or global store.
 
----
+The Home animation coordinator uses separate entrance, origin reveal, origin tilt and scroll hooks. Scroll timing and telemetry values are kept together in `use-home-scroll.ts`. GSAP media contexts, DOM listeners, resource handlers and timers are cleaned up on unmount or preference changes.
 
-### Author
+## Routes
 
-- **Maksym Shavryhin** — _Main Developer_ ([GitHub Profile](https://github.com/sh00tn1ck29))
+| URL | Page |
+| --- | --- |
+| `/` | Home; optional `?car=ae86`, `rx7`, `r34`, `a80`, `nsx` or `ek9` |
+| `/legends` | Searchable machine archive |
+| `/legends/:machineId` | Shared detail page for one of the six IDs above |
+| `/culture` | JDM history and culture |
+| Any unknown route or machine ID | Not Found |
+
+Pages load with `React.lazy` and `Suspense`. Titles and keyboard focus update after the destination page mounts. An error boundary offers reload if a page chunk cannot load. `vercel.json` configures SPA rewrites for direct links and refreshes.
+
+## Tests and CI
+
+Vitest/Testing Library cover route landmarks, asynchronous navigation and focus, search normalization, combined filters and reset, URL normalization/history, gallery races/decode errors/timeouts/retry and video fallback/preferences. Animation layout and timing also require browser checks; jsdom does not simulate layout or video decoding.
+
+GitHub Actions runs `npm ci`, lint, test, build and the bundle report on push and pull request. It uses read-only repository permissions and performs no deployment. The hosted workflow must run on GitHub after these changes are pushed.
+
+## Media and performance
+
+JPEG source files are retained for regeneration. Vite resolves them to generated WebP URLs, while `ResponsiveImage` supplies `srcSet`, intrinsic dimensions and layout-specific `sizes`. Below-the-fold photos are lazy-loaded; hero images and the video poster have priority. The generated Shared manifest imports only Shared WebP files, never upper-layer source assets.
+
+After replacing JPEG files or changing Japanese text, run `npm run optimize:assets` and commit the regenerated files with the source change. See [scripts/README.md](scripts/README.md).
+
+See [media sources and verification limits](docs/media.md), [removed unused files](docs/removed-media.json), and [technical audit](docs/audit.md). Source links and licence labels are attribution records, not blanket permission to redistribute third-party media. Initial D/Hot-Version imagery has no confirmed reuse permission in this repository.
+
+## Author
+
+**Maksym Shavryhin** — Main Developer ([GitHub Profile](https://github.com/sh00tn1ck29)).

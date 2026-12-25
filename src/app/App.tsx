@@ -1,4 +1,4 @@
-﻿import { AppRouter } from './providers/router';
+﻿import { AppRouter } from '@/app/providers/router';
 import './styles/index.scss';
 import './styles/fonts';
 

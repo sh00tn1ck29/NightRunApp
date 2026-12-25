@@ -1,0 +1,98 @@
+{
+  "reason": "No runtime imports, CSS URLs or public URL references; verified before deletion. Active touge-scroll.mp4 and poster retained.",
+  "totalBytes": 19162453,
+  "files": [
+    {
+      "file": "src/pages/culture/assets/scene-expressway.jpg",
+      "bytes": 362409
+    },
+    {
+      "file": "src/pages/culture/assets/scene-media.jpg",
+      "bytes": 687816
+    },
+    {
+      "file": "src/pages/home/assets/origin-night.jpg",
+      "bytes": 25255
+    },
+    {
+      "file": "src/pages/machine/assets/a80-detail.jpg",
+      "bytes": 433493
+    },
+    {
+      "file": "src/pages/machine/assets/a80-front.jpg",
+      "bytes": 531452
+    },
+    {
+      "file": "src/pages/machine/assets/a80-orange.jpg",
+      "bytes": 2155505
+    },
+    {
+      "file": "src/pages/machine/assets/a80-rear.jpg",
+      "bytes": 651646
+    },
+    {
+      "file": "src/pages/machine/assets/a80-street.jpg",
+      "bytes": 888840
+    },
+    {
+      "file": "src/pages/machine/assets/r34-editorial-meet.jpg",
+      "bytes": 551430
+    },
+    {
+      "file": "src/pages/machine/assets/r34-front.jpg",
+      "bytes": 241681
+    },
+    {
+      "file": "src/pages/machine/assets/r34-rear.jpg",
+      "bytes": 357610
+    },
+    {
+      "file": "src/pages/machine/assets/r34-side.jpg",
+      "bytes": 223904
+    },
+    {
+      "file": "src/pages/machine/assets/rx7-editorial-orange.jpg",
+      "bytes": 886328
+    },
+    {
+      "file": "src/pages/machine/assets/rx7-front.jpg",
+      "bytes": 155733
+    },
+    {
+      "file": "src/pages/machine/assets/rx7-rear.jpg",
+      "bytes": 201857
+    },
+    {
+      "file": "src/pages/machine/assets/rx7-tuned.jpg",
+      "bytes": 277244
+    },
+    {
+      "file": "src/widgets/culture/assets/engine.jpg",
+      "bytes": 118749
+    },
+    {
+      "file": "src/widgets/culture/assets/golden.jpg",
+      "bytes": 5911828
+    },
+    {
+      "file": "src/widgets/culture/assets/tuning.jpg",
+      "bytes": 343613
+    },
+    {
+      "file": "public/videos/touge-background.mp4",
+      "bytes": 996293
+    },
+    {
+      "file": "public/videos/touge-fc4a923c.mp4",
+      "bytes": 988123
+    },
+    {
+      "file": "public/videos/touge.mov",
+      "bytes": 1225879
+    },
+    {
+      "file": "public/videos/touge.mp4",
+      "bytes": 945765
+    }
+  ]
+}

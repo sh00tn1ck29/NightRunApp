@@ -2,7 +2,7 @@
   background: #141719; color: #f3efe5;
   .header { position: absolute; top: 0; z-index: 2; }
   &__container { width: min(88%, 1680px); margin-inline: auto; }
-  &__label { display: flex; align-items: center; gap: 12px; margin: 0; color: #999890; font: 400 8px/1.5 var(--font-technical); letter-spacing: 1.5px; text-transform: uppercase; }
+  &__label { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 0; color: #999890; font: 400 10px/1.5 var(--font-technical); letter-spacing: 1.5px; text-transform: uppercase; }
   &__label > span:first-child { margin-right: 8px; color: #ff513b; }
   &__label i { width: 60px; height: 1px; margin-left: 8px; background: currentColor; opacity: .35; }
   a:focus-visible { outline: 2px solid #ff513b; outline-offset: 6px; }
@@ -11,7 +11,7 @@
   position: relative; isolation: isolate; min-height: max(880px, 100svh); overflow: hidden; background: #080909;
   &__image { position: absolute; z-index: -3; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 55%; filter: grayscale(1) brightness(.65); }
   &::before { content: ''; position: absolute; z-index: -2; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,.65), transparent 70%), linear-gradient(0deg, rgba(8,9,9,.85), transparent 50%, rgba(0,0,0,.45)); }
-  &__back { position: absolute; top: 128px; left: 4%; color: #aaa59b; text-decoration: none; text-transform: uppercase; font: 700 8px/1.5 var(--font-technical); letter-spacing: 1px; }
+  &__back { display: inline-flex; align-items: center; min-height: 44px; position: absolute; top: 128px; left: 4%; color: #aaa59b; text-decoration: none; text-transform: uppercase; font: 700 11px/1.5 var(--font-technical); letter-spacing: 1px; }
   &__back:hover { color: #ff513b; }
   &__number { position: absolute; top: 23%; right: 3%; color: rgba(243,239,229,.12); font: italic 800 clamp(100px, 11vw, 180px)/1 var(--font-primary); letter-spacing: -.07em; }
   &__content { width: min(86%, 1500px); margin-inline: auto; padding-block: clamp(300px, 43vh, 460px) 65px; }
@@ -25,7 +25,7 @@
   &__badge > span { display: block; color: #999890; font: 700 7px/1.5 var(--font-technical); text-transform: uppercase; }
   &__badge strong { display: block; margin-top: 12px; font: italic 700 30px/1.2 var(--font-primary); }
   &__meter { height: 3px; margin: 18px 0 10px; background: linear-gradient(90deg, #f3efe5 68%, #ff513b 68% 86%, #343638 86%); }
-  &__credit { position: absolute; bottom: 12px; left: 4%; margin: 0; color: #999890; font: 400 8px/1.5 var(--font-technical); }
+  &__credit { overflow-wrap: anywhere; position: absolute; bottom: 12px; left: 4%; margin: 0; color: #999890; font: 400 11px/1.5 var(--font-technical); }
   &__credit a { color: inherit; text-underline-offset: 3px; }
 }
 .machine-technical {
@@ -33,19 +33,19 @@
   &__heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; margin: 64px 0 72px; }
   h2 { margin: 0; font: italic 800 clamp(80px, 9.5vw, 156px)/.75 var(--font-primary); letter-spacing: -.055em; text-transform: uppercase; }
   h2 span { display: block; color: transparent; -webkit-text-stroke: 1.5px #f3efe5; }
-  &__heading p { margin: 0 0 8px; color: #999890; text-align: right; font: 400 8px/1.6 var(--font-technical); letter-spacing: 1px; text-transform: uppercase; }
+  &__heading p { margin: 0 0 8px; color: #999890; text-align: right; font: 400 10px/1.6 var(--font-technical); letter-spacing: 1px; text-transform: uppercase; }
   &__specs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 0; border-block: 1px solid #3a3d3e; }
   &__specs > div { min-width: 0; padding: 28px 22px 40px; border-right: 1px solid #3a3d3e; }
-  dt { margin-bottom: 32px; color: #999890; font: 400 7px/1.5 var(--font-technical); letter-spacing: 1px; text-transform: uppercase; }
+  dt { margin-bottom: 32px; color: #999890; font: 400 10px/1.5 var(--font-technical); letter-spacing: 1px; text-transform: uppercase; }
   dd { margin: 0; font: italic 700 clamp(22px, 2vw, 32px)/1.2 var(--font-primary); }
 }
 .machine-history {
-  &__sources { max-width: 520px; margin: 28px 0 0; color: #77776f; font: 400 8px/1.8 var(--font-technical); }
+  &__sources { max-width: 520px; margin: 28px 0 0; color: #5d5e5d; font: 400 11px/1.8 var(--font-technical); }
   &__sources a { color: inherit; text-underline-offset: 3px; }
   display: grid; grid-template-columns: 43% 57%; background: #f3efe5; color: #141719;
   &__year { position: relative; display: grid; place-items: center; min-height: 820px; overflow: hidden; background: repeating-linear-gradient(108deg, transparent 0 76px, rgba(243,239,229,.09) 77px 78px), #ff513b; color: #f3efe5; }
-  &__year > span { display: block; rotate: -90deg; font: italic 800 clamp(170px, 17vw, 280px)/1 var(--font-primary); letter-spacing: -.08em; }
-  &__year small { position: absolute; bottom: 36px; left: 30px; rotate: 180deg; font: 700 8px/1 var(--font-technical); letter-spacing: 1px; text-transform: uppercase; }
+  &__year > span { color: #fff8eb; display: block; rotate: -90deg; font: italic 800 clamp(170px, 17vw, 280px)/1 var(--font-primary); letter-spacing: -.08em; }
+  &__year small { color: #141719; position: absolute; bottom: 36px; left: 30px; rotate: 180deg; font: 700 10px/1 var(--font-technical); letter-spacing: 1px; text-transform: uppercase; }
   &__content { padding: 72px clamp(40px, 7vw, 120px) 96px; }
   h2 { margin: 60px 0 44px; font: italic 800 clamp(60px, 5.8vw, 96px)/.85 var(--font-primary); letter-spacing: -.045em; text-transform: uppercase; }
   &__text { max-width: 520px; margin: 0; font: 400 18px/1.55 var(--font-primary); color: #5d5e5d; }
@@ -75,7 +75,7 @@
     &__badge { right: 20px; bottom: 48px; width: 145px; padding: 12px; }
     &__badge strong { margin-top: 5px; font-size: 24px; }
     &__meter { margin-top: 10px; }
-    &__credit { left: 20px; right: 20px; font-size: 7px; }
+    &__credit { left: 20px; right: 20px; font-size: 11px; }
   }
   .machine-technical {
     padding-block: 72px;
@@ -98,3 +98,6 @@
     .machine-history__motto { margin-top: 36px; padding-left: 22px; font-size: 26px; }
   }
 }
+
+.machine-history .machine-page__label { color: #63645f; }
+.machine-history .machine-page__label > span:first-child { color: #b93728; }

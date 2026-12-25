@@ -1,4 +1,4 @@
-import { machines, type MachineId } from '../../../entities/machine';
+import { machines, type MachineId } from '@/entities/machine';
 
 export function relatedMachines(currentId: MachineId) {
   const start = machines.findIndex(machine => machine.id === currentId);

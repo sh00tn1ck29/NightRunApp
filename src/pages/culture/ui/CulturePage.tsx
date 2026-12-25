@@ -1,7 +1,7 @@
-import { ResponsiveImage } from '../../../shared/ui/ResponsiveImage';
+import { ResponsiveImage } from '@/shared/ui';
 import { useRef } from 'react';
-import { Header } from '../../../widgets/header';
-import { Footer } from '../../../widgets/footer';
+import { Header } from '@/widgets/header';
+import { Footer } from '@/widgets/footer';
 import { useCulturePageAnimations } from '../model/use-culture-page-animations';
 import background from '../assets/culture-night.jpg';
 import { MeaningSection } from './meaning-section/MeaningSection';
@@ -20,7 +20,7 @@ export function CulturePage() {
       <Header variant="archive" />
       <main>
       <div className="culture-page__intro">
-        <ResponsiveImage className="culture-page__background" src={background} alt="" aria-hidden="true" fetchPriority="high" />
+        <ResponsiveImage className="culture-page__background" sizes="100vw" src={background} alt="" aria-hidden="true" fetchPriority="high" />
         <section className="culture-page__hero" aria-label="JDM Culture">
           <div className="culture-page__edition" aria-label="03 — The culture behind the cars">
             <span className="culture-page__number" aria-hidden="true">03</span>

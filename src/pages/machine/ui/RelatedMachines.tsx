@@ -1,6 +1,6 @@
-import { ResponsiveImage } from '../../../shared/ui/ResponsiveImage';
+import { ResponsiveImage } from '@/shared/ui';
 import { Link } from 'react-router';
-import { type MachineId } from '../../../entities/machine';
+import { type MachineId } from '@/entities/machine';
 import { relatedMachines } from '../model/related-machines';
 import './RelatedMachines.scss';
 

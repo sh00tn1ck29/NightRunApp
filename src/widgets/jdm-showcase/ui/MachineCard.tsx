@@ -1,8 +1,8 @@
-import { ResponsiveImage } from '../../../shared/ui/ResponsiveImage';
+import { ResponsiveImage } from '@/shared/ui';
 import { Link } from 'react-router';
 import { useRef } from 'react';
 import { useMachineTilt } from '../model/use-machine-tilt';
-import { machinePhotoCredits, type Machine } from '../../../entities/machine';
+import { machinePhotoCredits, type Machine } from '@/entities/machine';
 
 type MachineCardProps = { machine: Machine };
 

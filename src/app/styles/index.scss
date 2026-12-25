@@ -4,6 +4,8 @@
 
 body {
   margin: 0;
+  background: #141719;
+  color: #f3efe5;
   font-family: var(--font-primary);
 }
 
@@ -39,3 +41,12 @@ button, input, select, textarea {
 
 :focus-visible { outline: 2px solid #ff513b; outline-offset: 4px; }
 main:focus { outline: none; }
+
+.route-loading, .not-found {
+  display: block;
+  min-height: 100svh;
+  padding: clamp(32px, 8vw, 120px);
+  background: #141719;
+  color: #f3efe5;
+}
+.not-found a, .not-found button { color: #ff513b; }

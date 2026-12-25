@@ -1,4 +1,4 @@
-import { ResponsiveImage } from '../../../../shared/ui/ResponsiveImage';
+import { ResponsiveImage } from '@/shared/ui';
 import roadPhoto from '../../assets/initial-d-anime.jpg';
 import './InitialDSection.scss';
 

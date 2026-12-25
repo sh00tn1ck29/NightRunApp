@@ -79,11 +79,7 @@
   &__loader-title > span { color: transparent; -webkit-text-stroke: 1px #f3efe5; }
   &__loader-track { height: 2px; overflow: hidden; background: #303335; }
   &__loader-track > span { display: block; width: 35%; height: 100%; background: #ff513b; animation: night-signal 1.5s ease-in-out infinite; }
-  &__loader-track--error > span { animation: none; }
   &__loader-status { display: block; margin: 16px 0 0; color: #aba79b; font: 400 9px/1.6 var(--font-technical); letter-spacing: 1px; text-transform: uppercase; }
-  &__loader-retry { display: flex; align-items: center; gap: 24px; min-height: 44px; margin-top: 20px; padding: 12px 18px; border: 1px solid #ff513b; color: #f3efe5; background: transparent; font: 400 10px/1.5 var(--font-technical); text-transform: uppercase; cursor: pointer; }
-  &__loader-retry:hover { background: #ff513b; }
-  &__loader-retry:focus-visible { outline: 2px solid #f3efe5; outline-offset: 4px; }
   &__loader-caption { position: absolute; bottom: 28px; left: 24px; color: #777970; font: 400 8px/1.6 var(--font-technical); letter-spacing: 1px; text-transform: uppercase; }
 
   @media (prefers-reduced-motion: reduce) {

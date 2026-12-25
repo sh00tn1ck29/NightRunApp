@@ -1,8 +1,8 @@
-import { ResponsiveImage } from '../../../../shared/ui/ResponsiveImage';
+import { ResponsiveImage } from '@/shared/ui';
 import tougePhoto from '../../assets/scene-touge.jpg';
-import expresswayPhoto from '../../../../shared/assets/jdm/a80-jdm-night.jpg';
+import expresswayPhoto from '@/shared/assets/jdm/a80-jdm-night.jpg';
 import tuningPhoto from '../../assets/scene-tuning.jpg';
-import { machines, machinePhotoCredits } from '../../../../entities/machine';
+import { machines, machinePhotoCredits } from '@/entities/machine';
 
 const mediaMachine = machines.find((machine) => machine.id === 'r34')!;
 const mediaCredit = machinePhotoCredits.r34!;
@@ -32,7 +32,7 @@ export function ScenesSection() {
           {scenes.map((scene) => (
             <article className={`culture-scenes__card culture-scenes__card--${scene.id}`} key={scene.id} aria-labelledby={`scene-${scene.id}`}>
               <div className="culture-scenes__image-wrap">
-                <ResponsiveImage className="culture-scenes__image" src={scene.image} alt={scene.alt} loading="lazy" decoding="async" />
+                <ResponsiveImage className="culture-scenes__image" sizes="(max-width: 767px) calc(100vw - 40px), 42vw" src={scene.image} alt={scene.alt} loading="lazy" decoding="async" />
                 <span className="culture-scenes__japanese" lang="ja" aria-hidden="true">{scene.japanese}</span>
               </div>
               <div className="culture-scenes__body">

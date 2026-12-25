@@ -1,10 +1,9 @@
-import { ResponsiveImage } from '../../../shared/ui/ResponsiveImage';
+import { ResponsiveImage, NotFoundContent } from '@/shared/ui';
 import { useRef } from 'react';
 import { Link, useParams } from 'react-router';
-import { machines, machinePhotoCredits } from '../../../entities/machine';
-import { Header } from '../../../widgets/header';
-import { Footer } from '../../../widgets/footer';
-import { NotFoundPage } from '../../not-found';
+import { machines, machinePhotoCredits } from '@/entities/machine';
+import { Header } from '@/widgets/header';
+import { Footer } from '@/widgets/footer';
 import { machineDetails } from '../model/machine-details';
 import { useMachineAnimations } from '../model/use-machine-animations';
 import { MachineGallery } from './MachineGallery';
@@ -17,7 +16,7 @@ export function MachinePage() {
   useMachineAnimations(pageRef, machineId);
   const machine = machines.find(({ id }) => id === machineId);
   const details = machine && machineDetails[machine.id];
-  if (!machine || !details) return <NotFoundPage />;
+  if (!machine || !details) return <NotFoundContent />;
   const credit = machinePhotoCredits[machine.id];
   const specs = [['Power', machine.power], ['Engine', details.engine], ['Capacity', details.capacity], ['Layout', machine.layout], ['Weight', details.weight]];
 
@@ -25,7 +24,7 @@ export function MachinePage() {
     <Header variant="archive" />
     <main>
       <section className="machine-hero" aria-labelledby="machine-title">
-        <ResponsiveImage className="machine-hero__image" src={machine.image} alt={machine.imageAlt} fetchPriority="high" />
+        <ResponsiveImage className="machine-hero__image" sizes="100vw" src={machine.image} alt={machine.imageAlt} fetchPriority="high" />
         <Link className="machine-hero__back" to="/legends">← Back to Legends</Link>
         <span className="machine-hero__number" aria-hidden="true">{machine.number}</span>
         <div className="machine-hero__content">

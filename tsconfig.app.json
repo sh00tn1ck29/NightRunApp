@@ -9,6 +9,8 @@
     "skipLibCheck": true,
 
     "moduleResolution": "bundler",
+    "strict": true,
+    "paths": { "@/*": ["./src/*"] },
     "allowImportingTsExtensions": true,
     "verbatimModuleSyntax": true,
     "moduleDetection": "force",

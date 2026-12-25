@@ -4,8 +4,8 @@
   color: #141719;
 
   &__container { width: min(88%, 1680px); margin-inline: auto; }
-  &__section-label { display: flex; align-items: center; gap: 22px; margin: 0; color: #7c7d78; font: 700 10px/1.5 var(--font-technical); letter-spacing: 1.5px; text-transform: uppercase; }
-  &__section-number { color: #ff513b; }
+  &__section-label { display: flex; align-items: center; gap: 22px; margin: 0; color: #63645f; font: 700 10px/1.5 var(--font-technical); letter-spacing: 1.5px; text-transform: uppercase; }
+  &__section-number { color: #b93728; }
   &__section-rule { width: 60px; height: 1px; background: #c8c6bf; }
   &__heading { display: flex; justify-content: space-between; align-items: flex-end; min-height: 260px; margin: 58px 0 62px; }
   &__title { align-self: flex-start; margin: 0; font: italic 800 clamp(112px, 10vw, 190px)/0.85 var(--font-primary); letter-spacing: -0.07em; }
@@ -14,7 +14,7 @@
   &__tab { position: relative; display: flex; align-items: baseline; gap: 18px; min-width: 0; padding: 22px 16px; background: #141719; color: #f3efe5; text-decoration: none; font: italic 800 27px/1 var(--font-primary); }
   &__tab-number { font: 700 8px/1 var(--font-technical); color: #a6a7a0; }
   &__tab--active { background: #ff513b; color: #fff8eb; }
-  &__tab--active &__tab-number { color: #fff8eb; }
+  &__tab--active &__tab-number { color: #141719; }
   &__tab--active::after { position: absolute; content: ''; inset-inline: 10px; bottom: 2px; height: 1px; background: #fff8eb; }
   &__tab:focus-visible { z-index: 2; outline: 2px solid #141719; outline-offset: 3px; }
   &__tab:hover { color: #fff; background: #303437; }
@@ -82,13 +82,12 @@
   max-width: 55%;
   margin: 0;
   color: #b5b6ae;
-  font: 400 8px/1.5 var(--font-technical);
+  overflow-wrap: anywhere; font: 400 11px/1.5 var(--font-technical);
 }
 
 .jdm-showcase__photo-credit a { color: inherit; text-underline-offset: 2px; }
 
+
 @media (max-width: 767px) {
   .jdm-showcase__photo-credit { top: 210px; bottom: auto; left: 16px; max-width: calc(100% - 32px); }
 }
-
-

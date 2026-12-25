@@ -15,10 +15,10 @@ export function Header({ variant = 'default' }: HeaderProps) {
   return (
     <header className={`header${variant === 'archive' ? ' header--archive' : ''}`}>
       <div className="header__inner">
-        <Link className="header__brand" to="/" aria-label="Touge Spirit - home">
-          <span className="header__mark" aria-hidden="true">TS</span>
-          <span className="header__wordmark" aria-hidden="true">
-            TOUGE<br />SPIRIT
+        <Link className="header__brand" to="/" aria-label="TS Touge Spirit - home">
+          <span className="header__mark" aria-hidden="true">TS</span>{' '}
+          <span className="header__wordmark">
+            TOUGE{' '}<br />SPIRIT
           </span>
         </Link>
 

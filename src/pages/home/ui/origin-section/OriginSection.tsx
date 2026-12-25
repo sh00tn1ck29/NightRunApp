@@ -1,6 +1,6 @@
-import { ResponsiveImage } from '../../../../shared/ui/ResponsiveImage';
+import { ResponsiveImage } from '@/shared/ui';
 import landscape from '../../assets/origin-landscape.jpg';
-import nightDrive from '../../../../shared/assets/jdm/rx7-editorial-white.jpg';
+import nightDrive from '@/shared/assets/jdm/rx7-editorial-white.jpg';
 import './OriginSection.scss';
 
 export function OriginSection() {

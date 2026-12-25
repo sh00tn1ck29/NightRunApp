@@ -1,10 +1,10 @@
-import { ResponsiveImage } from '../../../shared/ui/ResponsiveImage';
+import { ResponsiveImage } from '@/shared/ui';
 import { useRef } from 'react';
 import { useCultureAnimations } from '../model/use-culture-animations';
 import driftPhoto from '../assets/drift.jpg';
-import tuningPhoto from '../../../shared/assets/jdm/a80-jdm-rolling.jpg';
-import enginePhoto from '../../../shared/assets/jdm/rx7-editorial-blue.jpg';
-import goldenPhoto from '../../../shared/assets/jdm/nsx-meet.jpg';
+import tuningPhoto from '@/shared/assets/jdm/a80-jdm-rolling.jpg';
+import enginePhoto from '@/shared/assets/jdm/rx7-editorial-blue.jpg';
+import goldenPhoto from '@/shared/assets/jdm/nsx-meet.jpg';
 import './CultureSection.scss';
 
 const stories = [
@@ -68,7 +68,7 @@ export function CultureSection() {
           {stories.map((story) => (
             <article className={`culture__card culture__card--${story.id}`} key={story.id} aria-labelledby={`culture-${story.id}`}>
               <div className="culture__image-wrap">
-                <ResponsiveImage className="culture__image" src={story.image} alt={story.alt} loading="lazy" decoding="async" />
+                <ResponsiveImage className="culture__image" sizes="(max-width: 767px) calc(100vw - 40px), 44vw" src={story.image} alt={story.alt} loading="lazy" decoding="async" />
                 <span className="culture__japanese" lang="ja" aria-hidden="true">{story.japanese}</span>
               </div>
               <div className="culture__card-body">

@@ -9,7 +9,16 @@ async function walk(dir) {
 
 const files = await walk('src');
 const sources = files.filter(file => /\.(tsx?|scss)$/.test(file) && file !== 'src/shared/assets/image-sources.ts');
-const text = (await Promise.all(sources.map(file => fs.readFile(file, 'utf8')))).join('\n');
+const sourceContents = await Promise.all(sources.map(async file => ({ file, text: await fs.readFile(file, 'utf8') })));
+const text = sourceContents.map(source => source.text).join('\n');
+const referencedImages = new Set();
+for (const source of sourceContents) {
+  for (const match of source.text.matchAll(/(?:\bfrom\s*|\bimport\s*\(?\s*|\burl\(\s*)['"]([^'"]+\.jpe?g)['"]/gi)) {
+    const reference = match[1];
+    if (reference.startsWith('@/')) referencedImages.add(path.resolve('src', reference.slice(2)));
+    else if (reference.startsWith('.')) referencedImages.add(path.resolve(path.dirname(source.file), reference));
+  }
+}
 const output = 'src/shared/assets/responsive';
 await fs.mkdir(output, { recursive: true });
 const imports = [];
@@ -20,7 +29,7 @@ let before = 0;
 let after = 0;
 let count = 0;
 for (const file of files.filter(file => /\.jpe?g$/i.test(file))) {
-  if (!text.includes(path.basename(file))) continue;
+  if (!referencedImages.has(path.resolve(file))) continue;
   const input = await fs.readFile(file);
   const metadata = await sharp(input).metadata();
   const widths = [...new Set([320, 960, 1600, Math.min(metadata.width, 2400)].filter(width => width <= metadata.width))].sort((a, b) => a - b);
@@ -34,9 +43,10 @@ for (const file of files.filter(file => /\.jpe?g$/i.test(file))) {
     names.push(`${name} + ' ${width}w'`);
     after += (await fs.stat(dest)).size;
   }
-  imports.push(`import original${count} from '${path.relative('src/shared/assets', file).replaceAll('\\', '/').replace(/^(?!\.)/, './')}';`);
   replacements[file] = `${output}/${count}-${widths.at(-1)}.webp`;
-  entries.push(`[original${count}]: { srcSet: [${names.join(', ')}].join(', '), width: ${metadata.width}, height: ${metadata.height} }`);
+  // The Vite resolver maps each original import to this same local WebP URL.
+  // Shared runtime code must never import assets from pages or entities.
+  entries.push(`[image${count}_${widths.at(-1)}]: { srcSet: [${names.join(', ')}].join(', '), width: ${metadata.width}, height: ${metadata.height} }`);
   before += input.length;
   count++;
 }

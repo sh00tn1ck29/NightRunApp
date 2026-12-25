@@ -2,7 +2,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { MachineGallery } from './MachineGallery';
-import { machines } from '../../../entities/machine';
+import { machines } from '@/entities/machine';
 import { getMachinePhotos } from '../model/machine-photos';
 import { relatedMachines } from '../model/related-machines';
 
@@ -18,11 +18,33 @@ beforeEach(() => {
   PendingImage.requests = [];
   vi.stubGlobal('Image', PendingImage);
 });
-afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
+afterEach(() => { cleanup(); vi.useRealTimers(); vi.unstubAllGlobals(); });
 const buttons = () => screen.getAllByRole('button', { name: /^Photo / });
 const stage = () => document.querySelector<HTMLImageElement>('.machine-gallery__image')!;
 
 describe('archive gallery', () => {
+  it('reports decode failures and keeps the current photograph', async () => {
+    render(<MachineGallery machine={machines[0]} />);
+    const original = stage().getAttribute('src');
+    fireEvent.click(buttons()[1]);
+    PendingImage.requests[0].decode.mockRejectedValueOnce(new Error('Decode failed'));
+    await act(async () => { await PendingImage.requests[0].onload?.(); });
+    expect(stage().getAttribute('src')).toBe(original);
+    expect(screen.getByRole('alert')).toBeDefined();
+  });
+
+  it('times out a stalled request and ignores its late success', async () => {
+    vi.useFakeTimers();
+    render(<MachineGallery machine={machines[0]} />);
+    const original = stage().getAttribute('src');
+    fireEvent.click(buttons()[1]);
+    const late = PendingImage.requests[0].onload;
+    act(() => vi.advanceTimersByTime(15000));
+    expect(screen.getByRole('alert')).toBeDefined();
+    await act(async () => { await late?.(); });
+    expect(stage().getAttribute('src')).toBe(original);
+    expect(vi.getTimerCount()).toBe(0);
+  });
   it('keeps the current photograph until the next one has decoded', async () => {
     render(<MachineGallery machine={machines[0]} />);
     const original = stage().getAttribute('src');

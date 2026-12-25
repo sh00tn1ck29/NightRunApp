@@ -2,177 +2,142 @@
 import image0_320 from './responsive/0-320.webp';
 import image0_960 from './responsive/0-960.webp';
 import image0_1024 from './responsive/0-1024.webp';
-import original0 from '../../entities/machine/assets/a80.jpg';
 import image1_320 from './responsive/1-320.webp';
 import image1_960 from './responsive/1-960.webp';
 import image1_1600 from './responsive/1-1600.webp';
 import image1_1800 from './responsive/1-1800.webp';
-import original1 from '../../entities/machine/assets/ae86.jpg';
 import image2_320 from './responsive/2-320.webp';
 import image2_960 from './responsive/2-960.webp';
 import image2_1600 from './responsive/2-1600.webp';
 import image2_1800 from './responsive/2-1800.webp';
-import original2 from '../../entities/machine/assets/ek9.jpg';
 import image3_320 from './responsive/3-320.webp';
 import image3_960 from './responsive/3-960.webp';
 import image3_1600 from './responsive/3-1600.webp';
 import image3_1800 from './responsive/3-1800.webp';
-import original3 from '../../entities/machine/assets/nsx.jpg';
 import image4_320 from './responsive/4-320.webp';
 import image4_960 from './responsive/4-960.webp';
 import image4_1600 from './responsive/4-1600.webp';
 import image4_1800 from './responsive/4-1800.webp';
-import original4 from '../../entities/machine/assets/r34.jpg';
 import image5_320 from './responsive/5-320.webp';
 import image5_960 from './responsive/5-960.webp';
 import image5_1600 from './responsive/5-1600.webp';
 import image5_2400 from './responsive/5-2400.webp';
-import original5 from '../../entities/machine/assets/rx7-orange.jpg';
 import image6_320 from './responsive/6-320.webp';
 import image6_960 from './responsive/6-960.webp';
 import image6_1600 from './responsive/6-1600.webp';
 import image6_1920 from './responsive/6-1920.webp';
-import original6 from '../../entities/machine/assets/rx7.jpg';
 import image7_320 from './responsive/7-320.webp';
 import image7_960 from './responsive/7-960.webp';
 import image7_1600 from './responsive/7-1600.webp';
 import image7_2400 from './responsive/7-2400.webp';
-import original7 from '../../pages/culture/assets/culture-night.jpg';
 import image8_320 from './responsive/8-320.webp';
 import image8_960 from './responsive/8-960.webp';
 import image8_1080 from './responsive/8-1080.webp';
-import original8 from '../../pages/culture/assets/initial-d-anime.jpg';
 import image9_320 from './responsive/9-320.webp';
 import image9_960 from './responsive/9-960.webp';
 import image9_980 from './responsive/9-980.webp';
-import original9 from '../../pages/culture/assets/scene-touge.jpg';
 import image10_320 from './responsive/10-320.webp';
 import image10_960 from './responsive/10-960.webp';
 import image10_1400 from './responsive/10-1400.webp';
-import original10 from '../../pages/culture/assets/scene-tuning.jpg';
 import image11_320 from './responsive/11-320.webp';
 import image11_960 from './responsive/11-960.webp';
 import image11_1600 from './responsive/11-1600.webp';
-import original11 from '../../pages/home/assets/origin-landscape.jpg';
 import image12_320 from './responsive/12-320.webp';
 import image12_960 from './responsive/12-960.webp';
 import image12_1600 from './responsive/12-1600.webp';
 import image12_2400 from './responsive/12-2400.webp';
-import original12 from '../../pages/machine/assets/a80-jdm-front.jpg';
 import image13_320 from './responsive/13-320.webp';
 import image13_960 from './responsive/13-960.webp';
 import image13_1280 from './responsive/13-1280.webp';
-import original13 from '../../pages/machine/assets/ae86-front.jpg';
 import image14_320 from './responsive/14-320.webp';
 import image14_960 from './responsive/14-960.webp';
 import image14_1280 from './responsive/14-1280.webp';
-import original14 from '../../pages/machine/assets/ae86-meet.jpg';
 import image15_320 from './responsive/15-320.webp';
 import image15_960 from './responsive/15-960.webp';
 import image15_1280 from './responsive/15-1280.webp';
-import original15 from '../../pages/machine/assets/ae86-rear.jpg';
 import image16_320 from './responsive/16-320.webp';
 import image16_960 from './responsive/16-960.webp';
 import image16_1600 from './responsive/16-1600.webp';
 import image16_1920 from './responsive/16-1920.webp';
-import original16 from '../../pages/machine/assets/ek9-front.jpg';
 import image17_320 from './responsive/17-320.webp';
 import image17_960 from './responsive/17-960.webp';
 import image17_1600 from './responsive/17-1600.webp';
 import image17_1920 from './responsive/17-1920.webp';
-import original17 from '../../pages/machine/assets/ek9-rear.jpg';
 import image18_320 from './responsive/18-320.webp';
 import image18_960 from './responsive/18-960.webp';
 import image18_1600 from './responsive/18-1600.webp';
 import image18_2400 from './responsive/18-2400.webp';
-import original18 from '../../pages/machine/assets/ek9-sunset.jpg';
 import image19_320 from './responsive/19-320.webp';
 import image19_960 from './responsive/19-960.webp';
 import image19_1600 from './responsive/19-1600.webp';
 import image19_2400 from './responsive/19-2400.webp';
-import original19 from '../../pages/machine/assets/nsx-detail.jpg';
 import image20_320 from './responsive/20-320.webp';
 import image20_960 from './responsive/20-960.webp';
 import image20_1600 from './responsive/20-1600.webp';
 import image20_2400 from './responsive/20-2400.webp';
-import original20 from '../../pages/machine/assets/nsx-front.jpg';
 import image21_320 from './responsive/21-320.webp';
 import image21_960 from './responsive/21-960.webp';
 import image21_1280 from './responsive/21-1280.webp';
-import original21 from '../../pages/machine/assets/r34-detail.jpg';
 import image22_320 from './responsive/22-320.webp';
 import image22_960 from './responsive/22-960.webp';
 import image22_1600 from './responsive/22-1600.webp';
 import image22_2400 from './responsive/22-2400.webp';
-import original22 from '../../pages/machine/assets/r34-editorial-front.jpg';
 import image23_320 from './responsive/23-320.webp';
 import image23_960 from './responsive/23-960.webp';
 import image23_1600 from './responsive/23-1600.webp';
 import image23_2400 from './responsive/23-2400.webp';
-import original23 from '../../pages/machine/assets/r34-editorial-rear.jpg';
 import image24_320 from './responsive/24-320.webp';
 import image24_960 from './responsive/24-960.webp';
 import image24_1600 from './responsive/24-1600.webp';
 import image24_2400 from './responsive/24-2400.webp';
-import original24 from './jdm/a80-jdm-night.jpg';
 import image25_320 from './responsive/25-320.webp';
 import image25_960 from './responsive/25-960.webp';
 import image25_1600 from './responsive/25-1600.webp';
 import image25_2400 from './responsive/25-2400.webp';
-import original25 from './jdm/a80-jdm-rolling.jpg';
 import image26_320 from './responsive/26-320.webp';
 import image26_960 from './responsive/26-960.webp';
 import image26_1600 from './responsive/26-1600.webp';
 import image26_2400 from './responsive/26-2400.webp';
-import original26 from './jdm/nsx-meet.jpg';
 import image27_320 from './responsive/27-320.webp';
 import image27_960 from './responsive/27-960.webp';
 import image27_1600 from './responsive/27-1600.webp';
 import image27_2400 from './responsive/27-2400.webp';
-import original27 from './jdm/rx7-editorial-blue.jpg';
 import image28_320 from './responsive/28-320.webp';
 import image28_960 from './responsive/28-960.webp';
 import image28_1600 from './responsive/28-1600.webp';
 import image28_2400 from './responsive/28-2400.webp';
-import original28 from './jdm/rx7-editorial-white.jpg';
 import image29_320 from './responsive/29-320.webp';
 import image29_960 from './responsive/29-960.webp';
 import image29_1400 from './responsive/29-1400.webp';
-import original29 from '../../widgets/culture/assets/drift.jpg';
-import image30_320 from './responsive/30-320.webp';
-import image30_960 from './responsive/30-960.webp';
-import image30_1400 from './responsive/30-1400.webp';
-import original30 from '../../widgets/culture/assets/tuning.jpg';
 export const imageSources: Record<string, { srcSet: string; width: number; height: number }> = {
-[original0]: { srcSet: [image0_320 + ' 320w', image0_960 + ' 960w', image0_1024 + ' 1024w'].join(', '), width: 1024, height: 713 },
-[original1]: { srcSet: [image1_320 + ' 320w', image1_960 + ' 960w', image1_1600 + ' 1600w', image1_1800 + ' 1800w'].join(', '), width: 1800, height: 1200 },
-[original2]: { srcSet: [image2_320 + ' 320w', image2_960 + ' 960w', image2_1600 + ' 1600w', image2_1800 + ' 1800w'].join(', '), width: 1800, height: 1200 },
-[original3]: { srcSet: [image3_320 + ' 320w', image3_960 + ' 960w', image3_1600 + ' 1600w', image3_1800 + ' 1800w'].join(', '), width: 1800, height: 1039 },
-[original4]: { srcSet: [image4_320 + ' 320w', image4_960 + ' 960w', image4_1600 + ' 1600w', image4_1800 + ' 1800w'].join(', '), width: 1800, height: 1013 },
-[original5]: { srcSet: [image5_320 + ' 320w', image5_960 + ' 960w', image5_1600 + ' 1600w', image5_2400 + ' 2400w'].join(', '), width: 2400, height: 1600 },
-[original6]: { srcSet: [image6_320 + ' 320w', image6_960 + ' 960w', image6_1600 + ' 1600w', image6_1920 + ' 1920w'].join(', '), width: 1920, height: 1231 },
-[original7]: { srcSet: [image7_320 + ' 320w', image7_960 + ' 960w', image7_1600 + ' 1600w', image7_2400 + ' 2400w'].join(', '), width: 2400, height: 3200 },
-[original8]: { srcSet: [image8_320 + ' 320w', image8_960 + ' 960w', image8_1080 + ' 1080w'].join(', '), width: 1080, height: 608 },
-[original9]: { srcSet: [image9_320 + ' 320w', image9_960 + ' 960w', image9_980 + ' 980w'].join(', '), width: 980, height: 540 },
-[original10]: { srcSet: [image10_320 + ' 320w', image10_960 + ' 960w', image10_1400 + ' 1400w'].join(', '), width: 1400, height: 933 },
-[original11]: { srcSet: [image11_320 + ' 320w', image11_960 + ' 960w', image11_1600 + ' 1600w'].join(', '), width: 1600, height: 1000 },
-[original12]: { srcSet: [image12_320 + ' 320w', image12_960 + ' 960w', image12_1600 + ' 1600w', image12_2400 + ' 2400w'].join(', '), width: 2400, height: 1800 },
-[original13]: { srcSet: [image13_320 + ' 320w', image13_960 + ' 960w', image13_1280 + ' 1280w'].join(', '), width: 1280, height: 959 },
-[original14]: { srcSet: [image14_320 + ' 320w', image14_960 + ' 960w', image14_1280 + ' 1280w'].join(', '), width: 1280, height: 856 },
-[original15]: { srcSet: [image15_320 + ' 320w', image15_960 + ' 960w', image15_1280 + ' 1280w'].join(', '), width: 1280, height: 915 },
-[original16]: { srcSet: [image16_320 + ' 320w', image16_960 + ' 960w', image16_1600 + ' 1600w', image16_1920 + ' 1920w'].join(', '), width: 1920, height: 1187 },
-[original17]: { srcSet: [image17_320 + ' 320w', image17_960 + ' 960w', image17_1600 + ' 1600w', image17_1920 + ' 1920w'].join(', '), width: 1920, height: 941 },
-[original18]: { srcSet: [image18_320 + ' 320w', image18_960 + ' 960w', image18_1600 + ' 1600w', image18_2400 + ' 2400w'].join(', '), width: 2400, height: 4267 },
-[original19]: { srcSet: [image19_320 + ' 320w', image19_960 + ' 960w', image19_1600 + ' 1600w', image19_2400 + ' 2400w'].join(', '), width: 2400, height: 3600 },
-[original20]: { srcSet: [image20_320 + ' 320w', image20_960 + ' 960w', image20_1600 + ' 1600w', image20_2400 + ' 2400w'].join(', '), width: 2400, height: 1600 },
-[original21]: { srcSet: [image21_320 + ' 320w', image21_960 + ' 960w', image21_1280 + ' 1280w'].join(', '), width: 1280, height: 720 },
-[original22]: { srcSet: [image22_320 + ' 320w', image22_960 + ' 960w', image22_1600 + ' 1600w', image22_2400 + ' 2400w'].join(', '), width: 2400, height: 1480 },
-[original23]: { srcSet: [image23_320 + ' 320w', image23_960 + ' 960w', image23_1600 + ' 1600w', image23_2400 + ' 2400w'].join(', '), width: 2400, height: 1480 },
-[original24]: { srcSet: [image24_320 + ' 320w', image24_960 + ' 960w', image24_1600 + ' 1600w', image24_2400 + ' 2400w'].join(', '), width: 2400, height: 1600 },
-[original25]: { srcSet: [image25_320 + ' 320w', image25_960 + ' 960w', image25_1600 + ' 1600w', image25_2400 + ' 2400w'].join(', '), width: 2400, height: 1480 },
-[original26]: { srcSet: [image26_320 + ' 320w', image26_960 + ' 960w', image26_1600 + ' 1600w', image26_2400 + ' 2400w'].join(', '), width: 2400, height: 3600 },
-[original27]: { srcSet: [image27_320 + ' 320w', image27_960 + ' 960w', image27_1600 + ' 1600w', image27_2400 + ' 2400w'].join(', '), width: 2400, height: 1603 },
-[original28]: { srcSet: [image28_320 + ' 320w', image28_960 + ' 960w', image28_1600 + ' 1600w', image28_2400 + ' 2400w'].join(', '), width: 2400, height: 1600 },
-[original29]: { srcSet: [image29_320 + ' 320w', image29_960 + ' 960w', image29_1400 + ' 1400w'].join(', '), width: 1400, height: 933 },
-[original30]: { srcSet: [image30_320 + ' 320w', image30_960 + ' 960w', image30_1400 + ' 1400w'].join(', '), width: 1400, height: 2100 }
+[image0_1024]: { srcSet: [image0_320 + ' 320w', image0_960 + ' 960w', image0_1024 + ' 1024w'].join(', '), width: 1024, height: 713 },
+[image1_1800]: { srcSet: [image1_320 + ' 320w', image1_960 + ' 960w', image1_1600 + ' 1600w', image1_1800 + ' 1800w'].join(', '), width: 1800, height: 1200 },
+[image2_1800]: { srcSet: [image2_320 + ' 320w', image2_960 + ' 960w', image2_1600 + ' 1600w', image2_1800 + ' 1800w'].join(', '), width: 1800, height: 1200 },
+[image3_1800]: { srcSet: [image3_320 + ' 320w', image3_960 + ' 960w', image3_1600 + ' 1600w', image3_1800 + ' 1800w'].join(', '), width: 1800, height: 1039 },
+[image4_1800]: { srcSet: [image4_320 + ' 320w', image4_960 + ' 960w', image4_1600 + ' 1600w', image4_1800 + ' 1800w'].join(', '), width: 1800, height: 1013 },
+[image5_2400]: { srcSet: [image5_320 + ' 320w', image5_960 + ' 960w', image5_1600 + ' 1600w', image5_2400 + ' 2400w'].join(', '), width: 2400, height: 1600 },
+[image6_1920]: { srcSet: [image6_320 + ' 320w', image6_960 + ' 960w', image6_1600 + ' 1600w', image6_1920 + ' 1920w'].join(', '), width: 1920, height: 1231 },
+[image7_2400]: { srcSet: [image7_320 + ' 320w', image7_960 + ' 960w', image7_1600 + ' 1600w', image7_2400 + ' 2400w'].join(', '), width: 2400, height: 3200 },
+[image8_1080]: { srcSet: [image8_320 + ' 320w', image8_960 + ' 960w', image8_1080 + ' 1080w'].join(', '), width: 1080, height: 608 },
+[image9_980]: { srcSet: [image9_320 + ' 320w', image9_960 + ' 960w', image9_980 + ' 980w'].join(', '), width: 980, height: 540 },
+[image10_1400]: { srcSet: [image10_320 + ' 320w', image10_960 + ' 960w', image10_1400 + ' 1400w'].join(', '), width: 1400, height: 933 },
+[image11_1600]: { srcSet: [image11_320 + ' 320w', image11_960 + ' 960w', image11_1600 + ' 1600w'].join(', '), width: 1600, height: 1000 },
+[image12_2400]: { srcSet: [image12_320 + ' 320w', image12_960 + ' 960w', image12_1600 + ' 1600w', image12_2400 + ' 2400w'].join(', '), width: 2400, height: 1800 },
+[image13_1280]: { srcSet: [image13_320 + ' 320w', image13_960 + ' 960w', image13_1280 + ' 1280w'].join(', '), width: 1280, height: 959 },
+[image14_1280]: { srcSet: [image14_320 + ' 320w', image14_960 + ' 960w', image14_1280 + ' 1280w'].join(', '), width: 1280, height: 856 },
+[image15_1280]: { srcSet: [image15_320 + ' 320w', image15_960 + ' 960w', image15_1280 + ' 1280w'].join(', '), width: 1280, height: 915 },
+[image16_1920]: { srcSet: [image16_320 + ' 320w', image16_960 + ' 960w', image16_1600 + ' 1600w', image16_1920 + ' 1920w'].join(', '), width: 1920, height: 1187 },
+[image17_1920]: { srcSet: [image17_320 + ' 320w', image17_960 + ' 960w', image17_1600 + ' 1600w', image17_1920 + ' 1920w'].join(', '), width: 1920, height: 941 },
+[image18_2400]: { srcSet: [image18_320 + ' 320w', image18_960 + ' 960w', image18_1600 + ' 1600w', image18_2400 + ' 2400w'].join(', '), width: 2400, height: 4267 },
+[image19_2400]: { srcSet: [image19_320 + ' 320w', image19_960 + ' 960w', image19_1600 + ' 1600w', image19_2400 + ' 2400w'].join(', '), width: 2400, height: 3600 },
+[image20_2400]: { srcSet: [image20_320 + ' 320w', image20_960 + ' 960w', image20_1600 + ' 1600w', image20_2400 + ' 2400w'].join(', '), width: 2400, height: 1600 },
+[image21_1280]: { srcSet: [image21_320 + ' 320w', image21_960 + ' 960w', image21_1280 + ' 1280w'].join(', '), width: 1280, height: 720 },
+[image22_2400]: { srcSet: [image22_320 + ' 320w', image22_960 + ' 960w', image22_1600 + ' 1600w', image22_2400 + ' 2400w'].join(', '), width: 2400, height: 1480 },
+[image23_2400]: { srcSet: [image23_320 + ' 320w', image23_960 + ' 960w', image23_1600 + ' 1600w', image23_2400 + ' 2400w'].join(', '), width: 2400, height: 1480 },
+[image24_2400]: { srcSet: [image24_320 + ' 320w', image24_960 + ' 960w', image24_1600 + ' 1600w', image24_2400 + ' 2400w'].join(', '), width: 2400, height: 1600 },
+[image25_2400]: { srcSet: [image25_320 + ' 320w', image25_960 + ' 960w', image25_1600 + ' 1600w', image25_2400 + ' 2400w'].join(', '), width: 2400, height: 1480 },
+[image26_2400]: { srcSet: [image26_320 + ' 320w', image26_960 + ' 960w', image26_1600 + ' 1600w', image26_2400 + ' 2400w'].join(', '), width: 2400, height: 3600 },
+[image27_2400]: { srcSet: [image27_320 + ' 320w', image27_960 + ' 960w', image27_1600 + ' 1600w', image27_2400 + ' 2400w'].join(', '), width: 2400, height: 1603 },
+[image28_2400]: { srcSet: [image28_320 + ' 320w', image28_960 + ' 960w', image28_1600 + ' 1600w', image28_2400 + ' 2400w'].join(', '), width: 2400, height: 1600 },
+[image29_1400]: { srcSet: [image29_320 + ' 320w', image29_960 + ' 960w', image29_1400 + ' 1400w'].join(', '), width: 1400, height: 933 }
 };

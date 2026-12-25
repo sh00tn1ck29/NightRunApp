@@ -1,7 +1,7 @@
-import { ResponsiveImage } from '../../../shared/ui/ResponsiveImage';
+import { ResponsiveImage } from '@/shared/ui';
 import { useRef } from 'react';
 import { Link } from 'react-router';
-import { machinePhotoCredits } from '../../../entities/machine';
+import { machinePhotoCredits } from '@/entities/machine';
 import { useArchiveAnimations } from '../model/use-archive-animations';
 import { machineFilters, useMachineFilter } from '../model/use-machine-filter';
 import './MachineArchive.scss';
@@ -59,7 +59,7 @@ export function MachineArchive() {
             return (
               <article className="machine-archive__card" key={machine.id} aria-labelledby={`archive-${machine.id}`}>
                 <div className="machine-archive__image-wrap">
-                  <ResponsiveImage className="machine-archive__image" src={machine.image} alt={machine.imageAlt} loading="lazy" decoding="async" />
+                  <ResponsiveImage className="machine-archive__image" sizes="(max-width: 767px) calc(100vw - 40px), 44vw" src={machine.image} alt={machine.imageAlt} loading="lazy" decoding="async" />
                   <span className="machine-archive__japanese" lang="ja" aria-hidden="true">{machine.japanese}</span>
                   <span className="machine-archive__number" aria-hidden="true">{machine.number}</span>
                 </div>

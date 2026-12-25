@@ -1,10 +1,5 @@
-import { Link } from 'react-router';
+import { NotFoundContent } from '@/shared/ui';
 
 export function NotFoundPage() {
-  return (
-    <main>
-      <h1>404 — Страница не найдена</h1>
-      <Link to="/">На главную</Link>
-    </main>
-  );
+  return <NotFoundContent />;
 }
